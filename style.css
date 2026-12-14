@@ -11,9 +11,6 @@
    .community-list > .member, .member-name, .member-meta,
    .member-interests, .member-links, .legend
    .site-footer > .container
-
-   Put your authorized banner photo at images/banner.jpg,
-   or change --hero-image below.
 */
 
 @import url("https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap");
@@ -31,7 +28,7 @@
   --max-width: 1140px;
   --directory-width: 900px;
   --gutter: clamp(20px, 5vw, 48px);
-  --hero-image: url("images/banner.jpg");
+  --hero-image: url("images/womeninacgroupphoto.jpg");
   --header-height: 56px;
 }
 
