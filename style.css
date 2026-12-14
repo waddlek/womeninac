@@ -370,3 +370,43 @@ a.button:not([href]), .button:disabled {
         padding: 20px 8px;
     }
 }
+
+/* Small phone screens */
+@media (max-width: 480px) {
+    .hero {
+        min-height: 260px;
+        padding: 25px 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .container {
+        padding: 25px 20px 40px;
+    }
+
+    .intro {
+        padding-top: 15px;
+    }
+
+    .intro h2 {
+        font-size: 22px;
+    }
+
+    .intro p {
+        font-size: 16px;
+    }
+
+    .section {
+        margin: 50px 0;
+    }
+
+    .intro + .section {
+        margin-top: 50px;
+    }
+
+    .button {
+        padding: 10px 18px;
+    }
+}
