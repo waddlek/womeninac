@@ -1,508 +1,355 @@
-/* Women+ in Algebraic Combinatorics
-   Shared stylesheet for a plain HTML / GitHub Pages website.
-
-   Suggested classes:
-   .site-header > .site-title + nav
-   .hero > h1                     (homepage photo banner)
-   .page-header > h1              (interior page heading)
-   main.container                 (page content)
-   .intro, .section, .card-grid > .card, .button
-   .calendar-embed > iframe
-   .community-list > .member, .member-name, .member-meta,
-   .member-interests, .member-links, .legend
-   .site-footer > .container
-*/
-
+/* Shared website styles. Edit the colors here to change the theme. */
 @import url("https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap");
 
 :root {
-  --font: "Lato", Arial, sans-serif;
-  --text: #212121;
-  --muted: #606060;
-  --heading: #226e93;
-  --accent: #00677d;
-  --accent-hover: #004d60;
-  --surface: #ffffff;
-  --card-bg: #f4f9fa;
-  --border: #d7e1e3;
-  --max-width: 1140px;
-  --directory-width: 900px;
-  --gutter: clamp(20px, 5vw, 48px);
-  --hero-image: url("images/womeninacgroupphoto.jpg");
-  --header-height: 56px;
+    --teal: #00677d;
+    --blue: #226e93;
+    --light-teal: #f4f9fa;
+    --text: #212121;
 }
 
-*, *::before, *::after {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-padding-top: calc(var(--header-height) + 20px);
+/* General page layout */
+* {
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  background: var(--surface);
-  color: var(--text);
-  font-family: var(--font);
-  font-size: 16px;
-  line-height: 1.6;
-  overflow-wrap: break-word;
+    margin: 0;
+    font-family: Lato, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text);
+    background: white;
 }
 
-img {
-  display: block;
-  max-width: 100%;
-  height: auto;
+.container {
+    max-width: 1180px;
+    margin: auto;
+    padding: 30px 20px 60px;
 }
 
-a {
-  color: var(--accent);
-  text-underline-offset: 2px;
-}
-
-a:hover {
-  color: var(--accent-hover);
-}
-
-a:focus-visible, button:focus-visible, input:focus-visible,
-select:focus-visible, summary:focus-visible {
-  outline: 3px solid var(--heading);
-  outline-offset: 4px;
-}
-
-p {
-  margin: 0 0 1rem;
-}
-
-h1, h2, h3, h4 {
-  font-weight: 400;
-  line-height: 1.23;
-  color: var(--heading);
-  margin: 0 0 1rem;
+h1, h2, h3 {
+    color: var(--blue);
+    font-weight: 400;
+    line-height: 1.2;
 }
 
 h1 {
-  font-size: clamp(2.5rem, 5.5vw, 4rem);
-  font-weight: 300;
+    font-size: 64px;
+    font-weight: 300;
 }
 
 h2 {
-  font-size: clamp(1.85rem, 3.3vw, 2.5rem);
+    font-size: 40px;
+    text-align: center;
+    margin: 0 0 40px;
 }
 
 h3 {
-  font-size: 1.25rem;
-  color: var(--accent);
+    font-size: 20px;
 }
 
-ul, ol {
-  padding-inline-start: 1.5rem;
+a {
+    color: var(--teal);
 }
 
-hr {
-  margin: 2rem 0;
-  border: 0;
-  border-top: 1px solid var(--border);
+a:hover {
+    color: #004d60;
 }
 
-/* Site name and navigation */
+a:focus-visible, button:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 3px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Navigation */
 .site-header {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  min-height: var(--header-height);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 12px 28px;
-  background: #fff;
-  border-bottom: 1px solid #e1e1e1;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 28px;
+    background: white;
+    border-bottom: 1px solid #ddd;
 }
 
-.site-title, .site-brand {
-  color: var(--text);
-  text-decoration: none;
-  font-size: 1.25rem;
-  line-height: 1.3;
-  font-weight: 300;
+.site-title {
+    font-size: 20px;
+    font-weight: 300;
+    color: var(--text);
+    text-decoration: none;
 }
 
-.site-header nav, .site-header nav ul {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 26px;
+nav {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
 }
 
-.site-header nav ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
+nav ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
-.site-header nav a {
-  color: var(--muted);
-  text-decoration: none;
-  font-weight: 400;
-  font-size: 1rem;
+nav a {
+    color: #606060;
+    text-decoration: none;
 }
 
-.site-header nav a:hover,
-.site-header nav a.active,
-.site-header nav a[aria-current="page"] {
-  color: var(--text);
+nav a[aria-current="page"], nav a.active {
+    color: var(--text);
+    font-weight: bold;
 }
 
-.site-header nav a.active,
-.site-header nav a[aria-current="page"] {
-  font-weight: 700;
-}
-
-/* Full-width photo banner */
+/* Homepage banner: change the image filename here */
 .hero {
-  display: grid;
-  place-items: center;
-  min-height: clamp(300px, 29vw, 420px);
-  padding: 44px var(--gutter);
-  text-align: center;
-  background-color: #3b5058;
-  background-image: linear-gradient(rgba(0, 0, 0, .43),
-                                    rgba(0, 0, 0, .43)),
-                    var(--hero-image);
-  background-size: cover;
-  background-position: center;
+    background-color: #3b5058;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("images/banner.jpg");
+    background-position: center;
+    background-size: cover;
+    min-height: 380px;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 35px 20px;
 }
 
 .hero h1 {
-  max-width: 750px;
-  margin: 0;
-  color: #fff;
-  font-size: clamp(2.65rem, 6.3vw, 5.33rem);
-  font-weight: 300;
-  line-height: 1.02;
-  text-wrap: balance;
+    color: white;
+    font-size: 80px;
+    max-width: 700px;
+    margin: 0;
 }
 
-/* Simple title on interior pages */
-.page-header {
-  padding: clamp(48px, 7vw, 90px) var(--gutter);
-  text-align: center;
-}
-
-.page-header h1 {
-  margin: 0;
-}
-
-/* Main layout */
-.container {
-  width: min(var(--max-width), calc(100% - 2 * var(--gutter)));
-  margin-inline: auto;
-}
-
-main.container {
-  padding-block: 30px 64px;
-}
-
-.intro {
-  margin-bottom: clamp(48px, 8vw, 100px);
-}
-
-.intro h2, .intro h3, .tagline {
-  text-align: center;
-  color: var(--accent);
-  font-size: clamp(1.1rem, 1.8vw, 1.25rem);
-  font-weight: 400;
-  line-height: 1.45;
+/* Homepage sections */
+.intro h2 {
+    color: var(--teal);
+    font-size: 20px;
+    margin-bottom: 16px;
 }
 
 .section {
-  margin-block: clamp(56px, 8vw, 104px);
+    margin: 100px 0;
 }
 
-.section > h2, .section-title {
-  text-align: center;
-  margin-bottom: clamp(24px, 4vw, 48px);
-}
-
-.lead {
-  font-size: 1.15rem;
-}
-
-.note, .small {
-  font-size: .94rem;
-}
-
-.note {
-  font-style: italic;
-}
-
-.center {
-  text-align: center;
-}
-
-/* Get Involved: two-by-two grid on desktop */
+/* Get Involved cards */
 .card-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  width: min(100%, 550px);
-  margin-inline: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    max-width: 550px;
+    margin: auto;
 }
 
 .card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 16px 18px;
-  text-align: center;
-  background: var(--card-bg);
-  border: 1px solid var(--border);
-  border-top: 4px solid var(--accent);
-  border-radius: 7px;
+    padding: 16px;
+    background: var(--light-teal);
+    border: 1px solid #d7e1e3;
+    border-top: 4px solid var(--teal);
+    border-radius: 7px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .card h3 {
-  font-size: 1.15rem;
-  font-weight: 700;
-  margin: 0 0 .45rem;
+    margin: 0;
+    color: var(--teal);
+    font-weight: bold;
 }
 
 .card p {
-  font-size: .95rem;
-  line-height: 1.45;
-  margin-bottom: 1rem;
+    margin: 8px 0 16px;
 }
 
-.card .button, .card .btn {
-  margin-top: auto;
+.card .button {
+    margin-top: auto;
 }
 
-/* Buttons: links or real buttons */
-.button, .btn {
-  display: inline-block;
-  padding: 8px 16px;
-  border: 1px solid transparent;
-  border-radius: 5px;
-  background: var(--accent);
-  color: #fff;
-  font: 400 .95rem/1.4 var(--font);
-  text-decoration: none;
-  text-align: center;
-  cursor: pointer;
+.button {
+    display: inline-block;
+    padding: 8px 16px;
+    background: var(--teal);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font: inherit;
 }
 
-.button:hover, .btn:hover {
-  background: var(--accent-hover);
-  color: #fff;
+.button:hover {
+    background: #004d60;
+    color: white;
 }
 
-.button:disabled, .btn:disabled {
-  opacity: .55;
-  cursor: not-allowed;
+/* An anchor without an href is a placeholder for a missing link. */
+a.button:not([href]), .button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* Community calendar */
+.calendar, .calendar-embed iframe {
+    display: block;
+    width: 100%;
+    height: 640px;
+    margin-top: 28px;
+    border: 1px solid #ddd;
+}
+
+/* Community list page styles (kept separate from homepage styles) */
+.page-header {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.page-header h1 {
+    margin: 0;
+}
+
+.center, .section-title {
+    text-align: center;
 }
 
 .button-row {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  margin-block: 44px;
+    text-align: center;
+    margin: 40px 0;
 }
 
-/* Embedded calendar (the iframe's own controls use Google's styles). */
-.calendar-embed {
-  margin-top: 28px;
+.note {
+    font-style: italic;
 }
 
-.calendar-embed iframe, iframe.calendar {
-  display: block;
-  width: 100%;
-  height: clamp(460px, 58vw, 680px);
-  border: 1px solid #ddd;
-  border-radius: 3px;
+.lead {
+    font-size: 18px;
 }
 
-/* Community directory */
 .community-list, .directory {
-  max-width: var(--directory-width);
-  margin: 0 auto;
+    max-width: 900px;
+    margin: auto;
 }
 
 .legend {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 20px;
-  align-items: center;
-  padding: 10px 15px;
-  margin: 0 0 24px;
-  border: 1px solid #ddd;
-  border-radius: 6px;
-  color: var(--muted);
-  font-size: .92rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-bottom: 24px;
 }
 
-.legend-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
+.legend-item, .member-links {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
 }
 
 .member {
-  padding: 24px clamp(0px, 6vw, 88px);
-  border-bottom: 1px solid #ddd;
-  color: #4d4d4d;
+    padding: 24px 40px;
+    border-bottom: 1px solid #ddd;
+    color: #4d4d4d;
 }
 
 .member-heading {
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  column-gap: 12px;
-  row-gap: 4px;
-  margin: 0;
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    margin: 0;
 }
 
 .member-name {
-  font-family: inherit;
-  font-size: 1rem;
-  font-weight: 700;
-  color: inherit;
-  margin: 0;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0;
+    color: inherit;
 }
 
-.member-meta, .member-pronouns {
-  color: var(--muted);
-  font-size: .95rem;
+.member-meta, .member-pronouns, .member-interests {
+    color: #606060;
 }
 
 .member-interests {
-  margin: 4px 0 0 20px;
-  color: var(--muted);
-}
-
-.member-links {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
+    margin: 4px 0 0;
 }
 
 .member-links a, .member-links button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border: 0;
-  padding: 4px;
-  background: transparent;
-  color: inherit;
-  font: inherit;
-  cursor: pointer;
-}
-
-.member-links a:hover, .member-links button:hover {
-  color: var(--accent);
+    color: inherit;
+    background: none;
+    border: none;
+    cursor: pointer;
 }
 
 .member-links svg, .legend svg {
-  width: 19px;
-  height: 19px;
-  flex-shrink: 0;
-}
-
-/* Optional directory search/filter */
-input, select, textarea {
-  font: inherit;
-  color: inherit;
+    width: 19px;
+    height: 19px;
 }
 
 .directory-search {
-  display: block;
-  width: 100%;
-  padding: 10px 14px;
-  margin-bottom: 20px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-  background: #fff;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    font: inherit;
+    border: 1px solid #ccc;
 }
 
-/* Footer */
 .site-footer {
-  padding: 30px 0;
-  background: #f1f1f1;
-  font-size: .93rem;
+    background: #f1f1f1;
+    font-size: 15px;
 }
 
-.site-footer p:last-child {
-  margin-bottom: 0;
-}
-
-/* Small screens */
+/* Phones and small screens */
 @media (max-width: 700px) {
-  .site-header {
-    padding: 12px 20px;
-    gap: 10px;
-    align-items: flex-start;
-    flex-direction: column;
-  }
+    .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding: 12px 20px;
+    }
 
-  .site-header nav, .site-header nav ul {
-    gap: 8px 20px;
-  }
+    .hero {
+        min-height: 300px;
+    }
 
-  .site-title, .site-brand {
-    font-size: 1.1rem;
-  }
+    .hero h1 {
+        font-size: 36px;
+    }
 
-  html {
-    scroll-padding-top: 115px;
-  }
+    h1 {
+        font-size: 42px;
+    }
 
-  .hero {
-    min-height: 300px;
-    padding-block: 38px;
-  }
+    h2 {
+        font-size: 30px;
+    }
 
-  main.container {
-    padding-block: 24px 48px;
-  }
+    .section {
+        margin: 60px 0;
+    }
 
-  .member {
-    padding: 20px 8px;
-  }
+    .card-grid {
+        grid-template-columns: 1fr;
+        max-width: 340px;
+    }
 
-  .member-interests {
-    margin-left: 0;
-  }
-}
+    .calendar, .calendar-embed iframe {
+        height: 500px;
+    }
 
-@media (max-width: 480px) {
-  .card-grid {
-    grid-template-columns: 1fr;
-    max-width: 340px;
-  }
-
-  .hero h1 {
-    font-size: clamp(2.25rem, 10vw, 3rem);
-  }
-
-  .calendar-embed iframe, iframe.calendar {
-    height: 500px;
-  }
-}
-
-@media print {
-  .site-header {
-    position: static;
-  }
-  .hero {
-    background: none;
-    min-height: 0;
-  }
-  .hero h1 {
-    color: #222;
-  }
-  .member, .card {
-    break-inside: avoid;
-  }
+    .member {
+        padding: 20px 8px;
+    }
 }
