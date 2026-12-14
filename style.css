@@ -133,10 +133,23 @@ nav a[aria-current="page"], nav a.active {
 }
 
 /* Homepage sections */
+.intro {
+    max-width: 780px;
+    margin: 0 auto;
+    text-align: center;
+}
+
 .intro h2 {
     color: var(--teal);
-    font-size: 20px;
+    font-size: 26px;
+    line-height: 1.4;
     margin-bottom: 16px;
+}
+
+.intro p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 0;
 }
 
 .section {
