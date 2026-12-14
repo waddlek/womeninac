@@ -115,7 +115,7 @@ nav a[aria-current="page"], nav a.active {
 /* Homepage banner: change the image filename here */
 .hero {
     background-color: #3b5058;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("images/banner.jpg");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("images/womeninacgroupphoto.jpg");
     background-position: center;
     background-size: cover;
     min-height: 380px;
