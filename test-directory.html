@@ -25,10 +25,10 @@
     <p>This page tests whether GitHub Pages can read the published Google Sheet without signing in.</p>
     <p id="result" role="status">Loading the spreadsheet…</p>
     <pre id="output"></pre>
-    <p><a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1DXyJ2OqPaiAVvDBD-pIW4sK-vWnB4RSQNzRKNc4DK2Jm3wByiPwYZ7kF3xY0S_0MwxC7YcAWUybc/pub?gid=1451054785&amp;single=true&amp;output=csv">Open the published CSV directly</a></p>
+    <p><a href="hhttps://docs.google.com/spreadsheets/d/e/2PACX-1vQ1DXyJ2OqPaiAVvDBD-pIW4sK-vWnB4RSQNzRKNc4DK2Jm3wByiPwYZ7kF3xY0S_0MwxC7YcAWUybc/pub?gid=1987404728&single=true&output=csv">Open the published CSV directly</a></p>
 
     <script>
-        const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1DXyJ2OqPaiAVvDBD-pIW4sK-vWnB4RSQNzRKNc4DK2Jm3wByiPwYZ7kF3xY0S_0MwxC7YcAWUybc/pub?gid=1451054785&single=true&output=csv';
+        const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1DXyJ2OqPaiAVvDBD-pIW4sK-vWnB4RSQNzRKNc4DK2Jm3wByiPwYZ7kF3xY0S_0MwxC7YcAWUybc/pub?gid=1987404728&single=true&output=csv';
 
         const result = document.getElementById('result');
         const output = document.getElementById('output');
@@ -51,7 +51,7 @@
                 const headers = csv.split(/\r?\n/)[0];
                 output.textContent = csv;
 
-                if (headers.includes('firstName') && headers.includes('lastName')) {
+                if (headers.includes('Preferred first name') && headers.includes('Last name')) {
                     result.textContent = 'SUCCESS: The spreadsheet CSV was loaded without Google credentials.';
                     result.style.color = 'green';
                 } else {
