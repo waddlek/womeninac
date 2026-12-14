@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Community List | Women+ in Algebraic Combinatorics</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="directory.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <a class="site-title" href="index.html">Women+ in Algebraic Combinatorics</a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="community-list.html" aria-current="page">Community list</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <h1>Community List</h1>
+        </div>
+
+        <div class="container">
+
+            <!-- About the list -->
+            <p class="lead">This is a list of women and gender-diverse people in algebraic combinatorics. People choose to place themselves on this list; we do not accept nominations from others.</p>
+
+            <p class="lead">The list exists to highlight members' mathematics, build connections across the community, and make it easier for people to find collaborators, speakers, and professional opportunities.</p>
+
+            <p class="note">Please use this list to invite and include, not to contact members for unrelated solicitations. If you'd like to share an announcement with all of the community at once, please email the info to <a href="mailto:womeninAC@gmail.com">womeninAC@gmail.com</a> with a request to forward.</p>
+
+            <!-- TODO: Add href="YOUR_REGISTRATION_FORM_URL" to the link below. -->
+            <div class="button-row">
+                <a class="button">Join the list</a>
+            </div>
+
+            <p class="note">Want to update or remove your entry? Use the same form, or email <a href="mailto:womeninAC@gmail.com">womeninAC@gmail.com</a> for help.</p>
+
+            <!-- directory.js loads approved entries from directory.json. -->
+            <section class="section">
+                <h2>Meet the Community</h2>
+
+                <div class="directory">
+                    <!-- Icons are reused in each member entry. -->
+                    <div class="legend">
+                        <div class="legend-item" data-icon="climate">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M8 11V5.5a1.5 1.5 0 0 1 3 0V10"></path>
+                                <path d="M11 9V4.5a1.5 1.5 0 0 1 3 0V10"></path>
+                                <path d="M14 9.5V6a1.5 1.5 0 0 1 3 0v7"></path>
+                                <path d="M8 10.5a1.5 1.5 0 0 0-3 0V15c0 4 2.5 6 6 6h3a6 6 0 0 0 6-6v-2a1.5 1.5 0 0 0-3 0"></path>
+                            </svg>
+                            <span>Comfortable answering workplace climate questions</span>
+                        </div>
+
+                        <div class="legend-item" data-icon="email">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                                <path d="m3 7 9 6 9-6"></path>
+                            </svg>
+                            <span>Click to copy email</span>
+                        </div>
+
+                        <div class="legend-item" data-icon="website">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M2 12h20 M12 2a15 15 0 0 1 0 20 M12 2a15 15 0 0 0 0 20"></path>
+                            </svg>
+                            <span>Visit website</span>
+                        </div>
+                    </div>
+
+                    <p id="directory-status" role="status">Loading directory…</p>
+                    <div id="directory-content"></div>
+                    <noscript>Please enable JavaScript to view the community list.</noscript>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Acknowledgements -->
+    <footer class="site-footer">
+        <div class="container">
+            We referenced the work of Spectra in deciding how to make our list, and we thank them for their hard work supporting the LGBTQ+ math community.
+        </div>
+    </footer>
+
+</body>
+</html>
