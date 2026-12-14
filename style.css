@@ -152,6 +152,10 @@ nav a[aria-current="page"], nav a.active {
     margin: 0;
 }
 
+.intro + .section {
+    margin-top: 60px;
+}
+
 .section {
     margin: 100px 0;
 }
